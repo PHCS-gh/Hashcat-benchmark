@@ -233,6 +233,7 @@
 | CPU | Memory | MD5 speed | Hashcat | Options | Driver | Runtime |
 |---|---:|---:|---|---|---|---|
 | Xeon E3-1270 v3 | 16 GB | - | 7.1.2-615-g15a71f8 | `-O` | — | — |
+| Xeon E3-1270 v5 | 32 GB | 550.6 MH/s | 7.1.2-338 | `-O` | — | — |
 
 ### AMD
 

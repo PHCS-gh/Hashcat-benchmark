@@ -87,7 +87,7 @@
 | RTX 4070 Ti SUPER | 16 GB | 85.0 GH/s | 6.2.6-813 | `-O -w 4` | 550.90.07 | CUDA 12.4 |
 | RTX 4080 | 16 GB | 98.3 GH/s | — | — | — | — |
 | RTX 4080 SUPER | 16 GB | 99.6 GH/s | 6.2.6-813 | `-O -w 4` | 550.67 | CUDA 12.4 |
-| [RTX 4090](https://github.com/PHCS-gh/Hashcat-benchmark/blob/main/NVIDIA/Nvidia%20RTX%204090%2024%20GB%2C%20128MCU) | 24 GB | 148.0 GH/s | 6.2.3 | `-O -w 4` | 545.92 | CUDA 12.3 |
+| [RTX 4090](https://github.com/PHCS-gh/Hashcat-benchmark/blob/main/NVIDIA/Nvidia%20RTX%204090%2024%20GB%2C%20128MCU) old-b | 24 GB | 161.0 GH/s | 8.1.0 | `-O -w 4` | 576.88 | CUDA 12.9 |
 
 ### RTX 50xx
 
